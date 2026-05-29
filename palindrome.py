@@ -11,7 +11,12 @@ def is_palindrome(text: str) -> bool:
 
 
 def main() -> None:
-    user_input = input("Enter text or a number to check for palindrome: ")
+    user_input = input("Enter a number to check for palindrome: ")
+
+    if not user_input.strip().lstrip('+-').isdigit():
+        print("Please enter a number, not text.")
+        return
+
     if is_palindrome(user_input):
         print(f'"{user_input}" is a palindrome.')
     else:
