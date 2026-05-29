@@ -3,8 +3,11 @@ def is_palindrome(text: str) -> bool:
 
     The check ignores spaces, punctuation, and case.
     """
+    print("Checking if the text is a palindrome...")
     cleaned = ''.join(ch.lower() for ch in text if ch.isalnum())
     return cleaned == cleaned[::-1]
+
+
 
 
 def main() -> None:
